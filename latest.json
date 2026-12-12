@@ -1,8 +1,8 @@
 {
-  "version": "5.14.2",
+  "version": "5.14.4",
   "released_at": "2026-12-12",
-  "summary": "Ae效率工具 v5.14.2 更新包",
-  "changelog": "### Fixed\n- 【棋子排列】「🎲 随机排列」现在**连着点击也会换一组新空位**：先用状态指纹确认中间没有别的编辑，再自动退回上一次的删减、重新随机，无需手动 Ctrl+Z。\n- 新一组空位会避开上一次的位置；数量规则、位置不动、每类统一、撤销方式全部不变。若检测到中间改过图层会停止并提示，避免误撤销你的操作。",
-  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.14.2/ae-efficiency-tool-v5.14.2.zip",
-  "zip_size": 242078
+  "summary": "Ae效率工具 v5.14.4 更新包",
+  "changelog": "### Fixed\n- 【棋子排列】修好「↩ 撤销」按钮：排列记录现在会存进 AE 设置，关掉面板或重启 AE 后仍然能撤销排列，不再提示没有快照。\n- 修掉一个会污染 AE 撤销栈的问题：没有可撤销内容时提前返回，撤销组没有正常关掉，后续操作可能被一次 Ctrl+Z 连带撤销。\n- 撤销排列时先确认排列层确实存在，只有删到了才恢复原始素材，并且恢复前检查重复；不会再凭空多出图层。\n- 状态栏改成看得懂的中文提示，并分别显示删掉的排列层数与恢复的原始素材数。",
+  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.14.4/ae-efficiency-tool-v5.14.4.zip",
+  "zip_size": 242356
 }
