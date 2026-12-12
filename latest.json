@@ -1,8 +1,8 @@
 {
-  "version": "5.14.1",
+  "version": "5.14.2",
   "released_at": "2026-12-12",
-  "summary": "Ae效率工具 v5.14.1 更新包",
-  "changelog": "### Fixed\n- 【棋子排列】修复「🎲 随机排列」每次都删同一个位置：候选层原先按选中层的原顺序固定挑选，某类只多 1 个时随机没有选择余地。\n- 现在先随机打乱候选层的挑选顺序，每次点击删掉的图层、替换素材的图层位置都会变；数量规则、目标数、位置不动、撤销方式全部不变。",
-  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.14.1/ae-efficiency-tool-v5.14.1.zip",
-  "zip_size": 243206
+  "summary": "Ae效率工具 v5.14.2 更新包",
+  "changelog": "### Fixed\n- 【棋子排列】「🎲 随机排列」现在**连着点击也会换一组新空位**：先用状态指纹确认中间没有别的编辑，再自动退回上一次的删减、重新随机，无需手动 Ctrl+Z。\n- 新一组空位会避开上一次的位置；数量规则、位置不动、每类统一、撤销方式全部不变。若检测到中间改过图层会停止并提示，避免误撤销你的操作。",
+  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.14.2/ae-efficiency-tool-v5.14.2.zip",
+  "zip_size": 242078
 }
