@@ -1,8 +1,8 @@
 {
-  "version": "5.16.0",
+  "version": "5.16.1",
   "released_at": "2026-12-17",
-  "summary": "Ae效率工具 v5.16.0 更新包",
-  "changelog": "### Added\n- 【图层组】在「独显」左边新增「🔒 / 🔓」按钮：点 🔒 一键锁定本组所有图层，再点 🔓 解锁本组图层。\n- 上锁/解锁只作用于本组组员，不碰组头；你之前手动锁住的图层不会被自动解锁。\n\n### Fixed\n- 修复图层被锁定后，折叠 / 独显 / 全隐操作对锁定图层失效的问题：这些操作现在会临时解锁、写入后再恢复锁定状态。",
-  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.16.0/ae-efficiency-tool-v5.16.0.zip",
-  "zip_size": 248268
+  "summary": "Ae效率工具 v5.16.1 更新包",
+  "changelog": "### Fixed\n- 【图层组】修正「🔒 / 🔓」图标方向：现在已锁定的组显示 🔒、未锁定的组显示 🔓。\n- 【图层组】上锁改为「统一接管」：连你之前在 AE 里手动锁住的层也一起接管并打上标记，再点解锁时一并解开。",
+  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.16.1/ae-efficiency-tool-v5.16.1.zip",
+  "zip_size": 245951
 }
