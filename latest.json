@@ -1,8 +1,8 @@
 {
-  "version": "5.15.1",
+  "version": "5.16.0",
   "released_at": "2026-12-17",
-  "summary": "Ae效率工具 v5.15.1 更新包",
-  "changelog": "### Fixed\n- 【图层组】修复「取消全隐」后部分图层没恢复、按钮没变回「全隐」的问题。\n- 单个图层恢复失败不再中断整组，其余图层照常恢复；失败的层保留标记，再点一次会重试，状态栏提示失败数量。",
-  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.15.1/ae-efficiency-tool-v5.15.1.zip",
-  "zip_size": 244691
+  "summary": "Ae效率工具 v5.16.0 更新包",
+  "changelog": "### Added\n- 【图层组】在「独显」左边新增「🔒 / 🔓」按钮：点 🔒 一键锁定本组所有图层，再点 🔓 解锁本组图层。\n- 上锁/解锁只作用于本组组员，不碰组头；你之前手动锁住的图层不会被自动解锁。\n\n### Fixed\n- 修复图层被锁定后，折叠 / 独显 / 全隐操作对锁定图层失效的问题：这些操作现在会临时解锁、写入后再恢复锁定状态。",
+  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.16.0/ae-efficiency-tool-v5.16.0.zip",
+  "zip_size": 248268
 }
