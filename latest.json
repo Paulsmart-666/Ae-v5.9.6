@@ -1,8 +1,8 @@
 {
-  "version": "5.14.4",
-  "released_at": "2026-12-12",
-  "summary": "Ae效率工具 v5.14.4 更新包",
-  "changelog": "### Fixed\n- 【棋子排列】修好「↩ 撤销」按钮：排列记录现在会存进 AE 设置，关掉面板或重启 AE 后仍然能撤销排列，不再提示没有快照。\n- 修掉一个会污染 AE 撤销栈的问题：没有可撤销内容时提前返回，撤销组没有正常关掉，后续操作可能被一次 Ctrl+Z 连带撤销。\n- 撤销排列时先确认排列层确实存在，只有删到了才恢复原始素材，并且恢复前检查重复；不会再凭空多出图层。\n- 状态栏改成看得懂的中文提示，并分别显示删掉的排列层数与恢复的原始素材数。",
-  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.14.4/ae-efficiency-tool-v5.14.4.zip",
-  "zip_size": 242356
+  "version": "5.15.0",
+  "released_at": "2026-12-17",
+  "summary": "Ae效率工具 v5.15.0 更新包",
+  "changelog": "### Added\n- 【图层组】新增「全隐」按钮：一键关掉整组的显示，再点「取消全隐」恢复。\n- 恢复时只打开被「全隐」关掉的层，你手动关掉的层保持原样。\n\n### Changed\n- 【图层组】「独奏」按钮改名为「独显」，功能不变。",
+  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.15.0/ae-efficiency-tool-v5.15.0.zip",
+  "zip_size": 243526
 }
