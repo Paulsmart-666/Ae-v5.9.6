@@ -1,8 +1,8 @@
 {
-  "version": "5.15.0",
+  "version": "5.15.1",
   "released_at": "2026-12-17",
-  "summary": "Ae效率工具 v5.15.0 更新包",
-  "changelog": "### Added\n- 【图层组】新增「全隐」按钮：一键关掉整组的显示，再点「取消全隐」恢复。\n- 恢复时只打开被「全隐」关掉的层，你手动关掉的层保持原样。\n\n### Changed\n- 【图层组】「独奏」按钮改名为「独显」，功能不变。",
-  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.15.0/ae-efficiency-tool-v5.15.0.zip",
-  "zip_size": 243526
+  "summary": "Ae效率工具 v5.15.1 更新包",
+  "changelog": "### Fixed\n- 【图层组】修复「取消全隐」后部分图层没恢复、按钮没变回「全隐」的问题。\n- 单个图层恢复失败不再中断整组，其余图层照常恢复；失败的层保留标记，再点一次会重试，状态栏提示失败数量。",
+  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.15.1/ae-efficiency-tool-v5.15.1.zip",
+  "zip_size": 244691
 }
