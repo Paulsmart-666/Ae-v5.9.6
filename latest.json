@@ -1,8 +1,8 @@
 {
-  "version": "5.16.1",
+  "version": "5.16.2",
   "released_at": "2026-12-17",
-  "summary": "Ae效率工具 v5.16.1 更新包",
-  "changelog": "### Fixed\n- 【图层组】修正「🔒 / 🔓」图标方向：现在已锁定的组显示 🔒、未锁定的组显示 🔓。\n- 【图层组】上锁改为「统一接管」：连你之前在 AE 里手动锁住的层也一起接管并打上标记，再点解锁时一并解开。",
-  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.16.1/ae-efficiency-tool-v5.16.1.zip",
-  "zip_size": 245951
+  "summary": "Ae效率工具 v5.16.2 更新包",
+  "changelog": "### Fixed\n- 修复【图层组】解锁 / 取消全隐 / 解散成员后，图层实际已生效但状态栏误报「成功 0 个（N 个失败）」且标记残留的问题：AE 的 ExtendScript 不支持 ES5 的 trim()，已改用兼容写法。",
+  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.16.2/ae-efficiency-tool-v5.16.2.zip",
+  "zip_size": 243666
 }
