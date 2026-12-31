@@ -1,8 +1,8 @@
 {
-  "version": "5.16.3",
+  "version": "5.16.4",
   "released_at": "2026-12-31",
-  "summary": "Ae效率工具 v5.16.3 更新包",
-  "changelog": "### Fixed\n- 修复【工程目录】工程降级后，切换或降级下一个工程时旧工程被重复降级、根目录堆积 `_AE24_2` / `_3`… 副本的问题：降级完成后自动清空待处理队列，切换 AE 工程时一并重置降级界面（队列 / 输出卡片 / 日志）。\n- 已有文件不会被删除或覆盖，输出命名规则保持不变。",
-  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.16.3/ae-efficiency-tool-v5.16.3.zip",
-  "zip_size": 245745
+  "summary": "Ae效率工具 v5.16.4 更新包",
+  "changelog": "### Fixed\n- 完善「切换工程自动清空」机制：切换 AE 工程时【批量序列导入】的母文件夹与扫描清单一并重置，不会把上一个工程的清单导进新工程；【棋子排列】的撤销快照按合成归属校验，不会误删上一个工程生成的图层；自定义的行列、间距、生长参数不再被重置，本地存档也不会被覆盖。",
+  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.16.4/ae-efficiency-tool-v5.16.4.zip",
+  "zip_size": 243903
 }
