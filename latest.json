@@ -1,8 +1,8 @@
 {
-  "version": "5.16.2",
-  "released_at": "2026-12-17",
-  "summary": "Ae效率工具 v5.16.2 更新包",
-  "changelog": "### Fixed\n- 修复【图层组】解锁 / 取消全隐 / 解散成员后，图层实际已生效但状态栏误报「成功 0 个（N 个失败）」且标记残留的问题：AE 的 ExtendScript 不支持 ES5 的 trim()，已改用兼容写法。",
-  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.16.2/ae-efficiency-tool-v5.16.2.zip",
-  "zip_size": 243666
+  "version": "5.16.3",
+  "released_at": "2026-12-31",
+  "summary": "Ae效率工具 v5.16.3 更新包",
+  "changelog": "### Fixed\n- 修复【工程目录】工程降级后，切换或降级下一个工程时旧工程被重复降级、根目录堆积 `_AE24_2` / `_3`… 副本的问题：降级完成后自动清空待处理队列，切换 AE 工程时一并重置降级界面（队列 / 输出卡片 / 日志）。\n- 已有文件不会被删除或覆盖，输出命名规则保持不变。",
+  "zip_url": "https://github.com/Paulsmart-666/Ae-v5.9.6/releases/download/v5.16.3/ae-efficiency-tool-v5.16.3.zip",
+  "zip_size": 245745
 }
